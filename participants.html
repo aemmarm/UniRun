@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uni-Run — Participants</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon">🏃</div>
+    <div><div class="logo-text">UNI-RUN</div><div class="logo-sub">UiTM Shah Alam</div></div>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-section">Main</div>
+    <a href="dashboard.html"    class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
+    <div class="nav-section">Management</div>
+    <a href="events.html"       class="nav-item"><span class="nav-icon">🏁</span> Events</a>
+    <a href="participants.html" class="nav-item active"><span class="nav-icon">👥</span> Participants</a>
+    <a href="racekit.html"      class="nav-item"><span class="nav-icon">📦</span> Race Kits</a>
+    <div class="nav-section">Account</div>
+    <a href="login.html" class="nav-item"><span class="nav-icon">🚪</span> Logout</a>
+  </nav>
+  <div class="sidebar-footer">© 2026 Uni-Run UiTM</div>
+</div>
+
+<div class="main">
+  <div class="topbar">
+    <div class="topbar-title">Participant Management</div>
+    <div class="topbar-right">
+      <div class="user-badge"><div class="user-avatar">A</div> Ahmad Zulkifli &nbsp;·&nbsp; Admin</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="flex items-center justify-between mb-3">
+      <div class="page-header" style="margin-bottom:0;">
+        <h1>Participants</h1>
+        <p>Manage all registered runners</p>
+      </div>
+      <button class="btn btn-primary" onclick="document.getElementById('addModal').style.display='flex'">
+        ＋ Add Participant
+      </button>
+    </div>
+
+    <!-- Filter -->
+    <div class="card mb-3" style="padding:1rem;">
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center;">
+        <input type="text" placeholder="🔍 Search by name or ID..." style="max-width:240px;"/>
+        <select style="max-width:200px;">
+          <option>All Events</option>
+          <option>UiTM Run 5K 2026</option>
+          <option>Virtual Marathon 10K</option>
+          <option>UiTM Half Marathon</option>
+        </select>
+        <select style="max-width:160px;">
+          <option>All Status</option>
+          <option>Confirmed</option>
+          <option>Pending</option>
+          <option>Cancelled</option>
+        </select>
+        <button class="btn btn-outline btn-sm">🔍 Search</button>
+      </div>
+    </div>
+
+    <!-- Table -->
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Participant</th>
+              <th>Student ID</th>
+              <th>Faculty</th>
+              <th>Event</th>
+              <th>Reg. Date</th>
+              <th>T-Shirt Size</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>
+                <div style="display:flex;align-items:center;gap:0.6rem;">
+                  <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--orange));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.75rem;">SN</div>
+                  <div><strong>Siti Nurhaliza</strong><br/><span class="text-muted">sitin@uitm</span></div>
+                </div>
+              </td>
+              <td>2023456789</td>
+              <td>FSKM</td>
+              <td>UiTM Run 5K 2026</td>
+              <td>20 Apr 2026</td>
+              <td>M</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+              <td><div style="display:flex;gap:0.4rem;"><button class="btn btn-outline btn-sm">✏️</button><button class="btn btn-danger btn-sm">🗑️</button></div></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>
+                <div style="display:flex;align-items:center;gap:0.6rem;">
+                  <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--orange));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.75rem;">JL</div>
+                  <div><strong>Jason Lim</strong><br/><span class="text-muted">jasonl@uitm</span></div>
+                </div>
+              </td>
+              <td>2022345678</td>
+              <td>FPP</td>
+              <td>Virtual Marathon 10K</td>
+              <td>19 Apr 2026</td>
+              <td>L</td>
+              <td><span class="badge badge-warning">Pending</span></td>
+              <td><div style="display:flex;gap:0.4rem;"><button class="btn btn-outline btn-sm">✏️</button><button class="btn btn-danger btn-sm">🗑️</button></div></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>
+                <div style="display:flex;align-items:center;gap:0.6rem;">
+                  <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--orange));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.75rem;">RK</div>
+                  <div><strong>Raj Kumar</strong><br/><span class="text-muted">rajk@uitm</span></div>
+                </div>
+              </td>
+              <td>2021234567</td>
+              <td>FE</td>
+              <td>UiTM Half Marathon</td>
+              <td>18 Apr 2026</td>
+              <td>XL</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+              <td><div style="display:flex;gap:0.4rem;"><button class="btn btn-outline btn-sm">✏️</button><button class="btn btn-danger btn-sm">🗑️</button></div></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>
+                <div style="display:flex;align-items:center;gap:0.6rem;">
+                  <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--orange));display:flex;align-items:center;justify-content:center;font-weight:800;font-size:0.75rem;">NA</div>
+                  <div><strong>Nur Aisyah</strong><br/><span class="text-muted">aisyah@uitm</span></div>
+                </div>
+              </td>
+              <td>2024567890</td>
+              <td>FSG</td>
+              <td>UiTM Run 5K 2026</td>
+              <td>17 Apr 2026</td>
+              <td>S</td>
+              <td><span class="badge badge-danger">Cancelled</span></td>
+              <td><div style="display:flex;gap:0.4rem;"><button class="btn btn-outline btn-sm">✏️</button><button class="btn btn-danger btn-sm">🗑️</button></div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Add Modal -->
+<div id="addModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:999;align-items:center;justify-content:center;">
+  <div class="card" style="width:100%;max-width:520px;max-height:90vh;overflow-y:auto;">
+    <div class="flex items-center justify-between mb-3">
+      <h2 style="font-family:'Bebas Neue';font-size:1.4rem;letter-spacing:0.05em;">Add Participant</h2>
+      <button class="btn btn-outline btn-sm" onclick="document.getElementById('addModal').style.display='none'">✕</button>
+    </div>
+    <div class="form-grid">
+      <div class="form-group full">
+        <label>SELECT EVENT</label>
+        <select><option>UiTM Run 5K 2026</option><option>Virtual Marathon 10K</option><option>UiTM Half Marathon</option></select>
+      </div>
+      <div class="form-group">
+        <label>FULL NAME</label>
+        <input type="text" placeholder="Runner's full name"/>
+      </div>
+      <div class="form-group">
+        <label>STUDENT ID</label>
+        <input type="text" placeholder="e.g. 2023123456"/>
+      </div>
+      <div class="form-group">
+        <label>FACULTY</label>
+        <select><option>FSKM</option><option>FPP</option><option>FE</option><option>FSG</option><option>FBM</option></select>
+      </div>
+      <div class="form-group">
+        <label>T-SHIRT SIZE</label>
+        <select><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select>
+      </div>
+      <div class="form-group full">
+        <label>STATUS</label>
+        <select><option>Confirmed</option><option>Pending</option><option>Cancelled</option></select>
+      </div>
+    </div>
+    <div style="display:flex;gap:0.8rem;margin-top:1.2rem;">
+      <button class="btn btn-primary" style="flex:1;justify-content:center;">💾 Save</button>
+      <button class="btn btn-outline" onclick="document.getElementById('addModal').style.display='none'">Cancel</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

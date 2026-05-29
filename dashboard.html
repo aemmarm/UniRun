@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uni-Run — Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon">🏃</div>
+    <div>
+      <div class="logo-text">UNI-RUN</div>
+      <div class="logo-sub">UiTM Shah Alam</div>
+    </div>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-section">Main</div>
+    <a href="dashboard.html" class="nav-item active"><span class="nav-icon">📊</span> Dashboard</a>
+    <div class="nav-section">Management</div>
+    <a href="events.html"       class="nav-item"><span class="nav-icon">🏁</span> Events</a>
+    <a href="participants.html" class="nav-item"><span class="nav-icon">👥</span> Participants</a>
+    <a href="racekit.html"      class="nav-item"><span class="nav-icon">📦</span> Race Kits</a>
+    <div class="nav-section">Account</div>
+    <a href="login.html"  class="nav-item"><span class="nav-icon">🚪</span> Logout</a>
+  </nav>
+  <div class="sidebar-footer">© 2026 Uni-Run UiTM</div>
+</div>
+
+<!-- Main -->
+<div class="main">
+  <div class="topbar">
+    <div class="topbar-title">Dashboard</div>
+    <div class="topbar-right">
+      <div class="user-badge">
+        <div class="user-avatar">A</div>
+        Ahmad Zulkifli &nbsp;·&nbsp; Admin
+      </div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="page-header">
+      <h1>Overview</h1>
+      <p>Welcome back! Here's what's happening with Uni-Run today.</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">🏁</div>
+        <div class="stat-value">12</div>
+        <div class="stat-label">Total Events</div>
+        <div class="stat-change">↑ 2 new this month</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">👟</div>
+        <div class="stat-value">348</div>
+        <div class="stat-label">Registered Runners</div>
+        <div class="stat-change">↑ 45 this week</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📦</div>
+        <div class="stat-value">291</div>
+        <div class="stat-label">Race Kits Sent</div>
+        <div class="stat-change">↑ 83% delivery rate</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">⏳</div>
+        <div class="stat-value">57</div>
+        <div class="stat-label">Pending Kits</div>
+        <div class="stat-change" style="color:var(--warning);">↓ 12 from last week</div>
+      </div>
+    </div>
+
+    <!-- Charts + Recent -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-bottom:1.5rem;">
+
+      <!-- Bar Chart -->
+      <div class="card">
+        <div class="card-title">📈 Monthly Registrations</div>
+        <div class="chart-bar-wrap">
+          <div class="chart-bar" style="height:40%"></div>
+          <div class="chart-bar" style="height:55%"></div>
+          <div class="chart-bar" style="height:70%"></div>
+          <div class="chart-bar" style="height:45%"></div>
+          <div class="chart-bar" style="height:85%"></div>
+          <div class="chart-bar" style="height:60%"></div>
+          <div class="chart-bar" style="height:100%"></div>
+        </div>
+        <div class="chart-labels">
+          <div class="chart-label">Oct</div>
+          <div class="chart-label">Nov</div>
+          <div class="chart-label">Dec</div>
+          <div class="chart-label">Jan</div>
+          <div class="chart-label">Feb</div>
+          <div class="chart-label">Mar</div>
+          <div class="chart-label">Apr</div>
+        </div>
+      </div>
+
+      <!-- Donut placeholder -->
+      <div class="card">
+        <div class="card-title">🏷️ Event Status Breakdown</div>
+        <div style="display:flex;align-items:center;justify-content:center;gap:2rem;height:140px;">
+          <div style="position:relative;width:100px;height:100px;">
+            <svg viewBox="0 0 36 36" style="width:100%;transform:rotate(-90deg);">
+              <circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--surface2)" stroke-width="3"/>
+              <circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--primary)" stroke-width="3"
+                stroke-dasharray="50 50" stroke-linecap="round"/>
+              <circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--orange)" stroke-width="3"
+                stroke-dasharray="30 70" stroke-dashoffset="-50" stroke-linecap="round"/>
+              <circle cx="18" cy="18" r="15.9" fill="none" stroke="var(--success)" stroke-width="3"
+                stroke-dasharray="20 80" stroke-dashoffset="-80" stroke-linecap="round"/>
+            </svg>
+            <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue';font-size:1.2rem;">12</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:0.5rem;font-size:0.78rem;">
+            <div style="display:flex;align-items:center;gap:0.5rem;"><div style="width:10px;height:10px;border-radius:2px;background:var(--primary);"></div> Upcoming (6)</div>
+            <div style="display:flex;align-items:center;gap:0.5rem;"><div style="width:10px;height:10px;border-radius:2px;background:var(--orange);"></div> Ongoing (4)</div>
+            <div style="display:flex;align-items:center;gap:0.5rem;"><div style="width:10px;height:10px;border-radius:2px;background:var(--success);"></div> Completed (2)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Registrations -->
+    <div class="card">
+      <div class="flex items-center justify-between mb-2">
+        <div class="card-title" style="margin-bottom:0;">🕐 Recent Registrations</div>
+        <a href="participants.html" class="btn btn-outline btn-sm">View All</a>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Runner</th>
+              <th>Event</th>
+              <th>Faculty</th>
+              <th>Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Siti Nurhaliza</strong><br/><span class="text-muted">sitin@uitm</span></td>
+              <td>UiTM Run 5K 2026</td>
+              <td>FSKM</td>
+              <td>20 Apr 2026</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+            </tr>
+            <tr>
+              <td><strong>Jason Lim</strong><br/><span class="text-muted">jasonl@uitm</span></td>
+              <td>Virtual Marathon 10K</td>
+              <td>FPP</td>
+              <td>19 Apr 2026</td>
+              <td><span class="badge badge-warning">Pending</span></td>
+            </tr>
+            <tr>
+              <td><strong>Raj Kumar</strong><br/><span class="text-muted">rajk@uitm</span></td>
+              <td>UiTM Half Marathon</td>
+              <td>FE</td>
+              <td>18 Apr 2026</td>
+              <td><span class="badge badge-success">Confirmed</span></td>
+            </tr>
+            <tr>
+              <td><strong>Nur Aisyah</strong><br/><span class="text-muted">aisyah@uitm</span></td>
+              <td>UiTM Run 5K 2026</td>
+              <td>FSG</td>
+              <td>17 Apr 2026</td>
+              <td><span class="badge badge-danger">Cancelled</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

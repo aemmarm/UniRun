@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Uni-Run — Events</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-icon">🏃</div>
+    <div><div class="logo-text">UNI-RUN</div><div class="logo-sub">UiTM Shah Alam</div></div>
+  </div>
+  <nav class="sidebar-nav">
+    <div class="nav-section">Main</div>
+    <a href="dashboard.html"    class="nav-item"><span class="nav-icon">📊</span> Dashboard</a>
+    <div class="nav-section">Management</div>
+    <a href="events.html"       class="nav-item active"><span class="nav-icon">🏁</span> Events</a>
+    <a href="participants.html" class="nav-item"><span class="nav-icon">👥</span> Participants</a>
+    <a href="racekit.html"      class="nav-item"><span class="nav-icon">📦</span> Race Kits</a>
+    <div class="nav-section">Account</div>
+    <a href="login.html" class="nav-item"><span class="nav-icon">🚪</span> Logout</a>
+  </nav>
+  <div class="sidebar-footer">© 2026 Uni-Run UiTM</div>
+</div>
+
+<div class="main">
+  <div class="topbar">
+    <div class="topbar-title">Event Management</div>
+    <div class="topbar-right">
+      <div class="user-badge"><div class="user-avatar">A</div> Ahmad Zulkifli &nbsp;·&nbsp; Admin</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="flex items-center justify-between mb-3">
+      <div class="page-header" style="margin-bottom:0;">
+        <h1>Events</h1>
+        <p>Manage all marathon and virtual run events</p>
+      </div>
+      <button class="btn btn-primary" onclick="document.getElementById('addModal').style.display='flex'">
+        ＋ Add Event
+      </button>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="card mb-3" style="padding:1rem;">
+      <div style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center;">
+        <input type="text" placeholder="🔍 Search events..." style="max-width:240px;"/>
+        <select style="max-width:160px;">
+          <option>All Status</option>
+          <option>Upcoming</option>
+          <option>Ongoing</option>
+          <option>Completed</option>
+        </select>
+        <select style="max-width:160px;">
+          <option>All Types</option>
+          <option>Marathon</option>
+          <option>Virtual Run</option>
+          <option>Fun Run</option>
+        </select>
+        <button class="btn btn-outline btn-sm">🔍 Search</button>
+      </div>
+    </div>
+
+    <!-- Table -->
+    <div class="card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Event Name</th>
+              <th>Type</th>
+              <th>Date</th>
+              <th>Location</th>
+              <th>Distance</th>
+              <th>Fee (RM)</th>
+              <th>Slots</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><strong>UiTM Run 5K 2026</strong></td>
+              <td><span class="badge badge-orange">Fun Run</span></td>
+              <td>15 May 2026</td>
+              <td>Padang UiTM SA</td>
+              <td>5 km</td>
+              <td>30.00</td>
+              <td>200 / 500</td>
+              <td><span class="badge badge-warning">Upcoming</span></td>
+              <td>
+                <div style="display:flex;gap:0.4rem;">
+                  <button class="btn btn-outline btn-sm">✏️</button>
+                  <button class="btn btn-danger btn-sm">🗑️</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><strong>Virtual Marathon 10K</strong></td>
+              <td><span class="badge badge-primary">Virtual</span></td>
+              <td>20 May 2026</td>
+              <td>Online</td>
+              <td>10 km</td>
+              <td>15.00</td>
+              <td>88 / 300</td>
+              <td><span class="badge badge-warning">Upcoming</span></td>
+              <td>
+                <div style="display:flex;gap:0.4rem;">
+                  <button class="btn btn-outline btn-sm">✏️</button>
+                  <button class="btn btn-danger btn-sm">🗑️</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><strong>UiTM Half Marathon</strong></td>
+              <td><span class="badge badge-success">Marathon</span></td>
+              <td>01 Apr 2026</td>
+              <td>Stadium UiTM SA</td>
+              <td>21 km</td>
+              <td>60.00</td>
+              <td>150 / 150</td>
+              <td><span class="badge badge-success">Completed</span></td>
+              <td>
+                <div style="display:flex;gap:0.4rem;">
+                  <button class="btn btn-outline btn-sm">✏️</button>
+                  <button class="btn btn-danger btn-sm">🗑️</button>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><strong>Night Run Shah Alam</strong></td>
+              <td><span class="badge badge-orange">Fun Run</span></td>
+              <td>10 Jun 2026</td>
+              <td>Tasik Shah Alam</td>
+              <td>7 km</td>
+              <td>25.00</td>
+              <td>60 / 400</td>
+              <td><span class="badge badge-warning">Upcoming</span></td>
+              <td>
+                <div style="display:flex;gap:0.4rem;">
+                  <button class="btn btn-outline btn-sm">✏️</button>
+                  <button class="btn btn-danger btn-sm">🗑️</button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Add Event Modal -->
+<div id="addModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:999;align-items:center;justify-content:center;">
+  <div class="card" style="width:100%;max-width:560px;max-height:90vh;overflow-y:auto;">
+    <div class="flex items-center justify-between mb-3">
+      <h2 style="font-family:'Bebas Neue';font-size:1.4rem;letter-spacing:0.05em;">Add New Event</h2>
+      <button class="btn btn-outline btn-sm" onclick="document.getElementById('addModal').style.display='none'">✕ Close</button>
+    </div>
+    <div class="form-grid">
+      <div class="form-group full">
+        <label>EVENT NAME</label>
+        <input type="text" placeholder="e.g. UiTM Run 5K 2026"/>
+      </div>
+      <div class="form-group">
+        <label>EVENT TYPE</label>
+        <select><option>Marathon</option><option>Virtual Run</option><option>Fun Run</option></select>
+      </div>
+      <div class="form-group">
+        <label>DISTANCE (KM)</label>
+        <input type="number" placeholder="e.g. 5"/>
+      </div>
+      <div class="form-group">
+        <label>EVENT DATE</label>
+        <input type="date"/>
+      </div>
+      <div class="form-group">
+        <label>REGISTRATION FEE (RM)</label>
+        <input type="number" placeholder="e.g. 30.00"/>
+      </div>
+      <div class="form-group full">
+        <label>LOCATION</label>
+        <input type="text" placeholder="e.g. Padang UiTM Shah Alam"/>
+      </div>
+      <div class="form-group">
+        <label>MAX PARTICIPANTS</label>
+        <input type="number" placeholder="e.g. 500"/>
+      </div>
+      <div class="form-group">
+        <label>STATUS</label>
+        <select><option>Upcoming</option><option>Ongoing</option><option>Completed</option></select>
+      </div>
+      <div class="form-group full">
+        <label>DESCRIPTION</label>
+        <textarea rows="3" placeholder="Describe the event..."></textarea>
+      </div>
+    </div>
+    <div style="display:flex;gap:0.8rem;margin-top:1.2rem;">
+      <button class="btn btn-primary" style="flex:1;justify-content:center;">💾 Save Event</button>
+      <button class="btn btn-outline" onclick="document.getElementById('addModal').style.display='none'">Cancel</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
